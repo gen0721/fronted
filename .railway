@@ -1,0 +1,7 @@
+{
+  "start": "npm run preview -- --port $PORT",
+  "install": "npm install",
+  "build": "npm run build",
+  "root": ".",
+  "service": "frontend"
+}
